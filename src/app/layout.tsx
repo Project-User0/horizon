@@ -24,14 +24,14 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
-  title: 'SchoolVista — Where Excellence Meets Education',
-  description: 'SchoolVista offers world-class K-12 education with experienced faculty, modern facilities, and a proven track record of academic excellence since 1998.',
+  title: 'Horizon EBHS School - Where Excellence Meets Education',
+  description: 'Horizon EBHS School offers world-class K-12 education with experienced faculty, modern facilities, and a proven track record of academic excellence since 1998.',
   icons: {
     icon: [{ url: '/favicon.ico', type: 'image/x-icon' }],
   },
   openGraph: {
-    title: 'SchoolVista — Excellence in Education',
-    description: 'Discover SchoolVista, a premier K-12 institution shaping future leaders.',
+    title: 'Horizon EBHS School - Excellence in Education',
+    description: 'Discover Horizon EBHS School, a premier K-12 institution shaping future leaders.',
     images: [{ url: '/assets/images/app_logo.png', width: 1200, height: 630 }],
   },
 };
