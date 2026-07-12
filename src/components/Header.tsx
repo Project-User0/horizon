@@ -53,7 +53,7 @@ export default function Header() {
               className="flex items-center gap-3 group"
               aria-label="Horizon EBHS School Home"
             >
-              <AppLogo size={36} />
+              <AppLogo size={64} />
 
               <div className="flex flex-col">
                 {/* Mobile & Tablet */}
@@ -87,12 +87,6 @@ export default function Header() {
 
             {/* Desktop CTA */}
             <div className="hidden lg:flex items-center gap-3">
-              {/* <Link
-                href="/admission"
-                className={`px-4 py-2 text-sm font-semibold ${isScrolled ? "text-foreground hover:text-foreground" : "text-white hover:text-white hover:bg-gray-600 rounded-full"} transition-colors`}
-              >
-                Inquire
-              </Link> */}
               <Link
                 href="/admission"
                 className="inline-flex items-center gap-2 px-5 py-2.5 bg-primary text-primary-foreground text-sm font-semibold rounded-xl hover:bg-accent transition-all duration-200 shadow-sm hover:shadow-glow-blue"
@@ -104,7 +98,7 @@ export default function Header() {
 
             {/* Mobile Hamburger */}
             <button
-              className="lg:hidden p-2 rounded-lg hover:bg-muted transition-colors"
+              className={`lg:hidden p-2 rounded-lg hover:bg-muted transition-colors ${isScrolled ? "text-foreground" : "text-white"}`}
               onClick={() => setMobileOpen(!mobileOpen)}
               aria-label={mobileOpen ? "Close menu" : "Open menu"}
               aria-expanded={mobileOpen}
@@ -141,14 +135,14 @@ export default function Header() {
             >
               <div className="flex items-center justify-between p-4 border-b border-border">
                 <div className="flex items-center gap-2">
-                  <AppLogo size={32} />
+                  <AppLogo size={64} />
                   <span className="font-display font-bold text-base">
-                    SchoolVista
+                    Horizon EBHS School
                   </span>
                 </div>
                 <button
                   onClick={() => setMobileOpen(false)}
-                  className="p-2 rounded-lg hover:bg-muted transition-colors"
+                  className="p-2 rounded-lg hover:bg-muted transition-colors text-foreground"
                   aria-label="Close menu"
                 >
                   <Icon name="XMarkIcon" size={20} />
@@ -165,7 +159,7 @@ export default function Header() {
                   >
                     <Link
                       href={link?.href}
-                      className="flex items-center gap-3 px-4 py-3 rounded-xl text-foreground font-medium hover:bg-muted transition-colors"
+                      className="flex items-center gap-3 px-4 py-3 rounded-xl font-medium hover:bg-muted transition-colors text-foreground"
                       onClick={() => setMobileOpen(false)}
                     >
                       {link?.label}
@@ -182,13 +176,6 @@ export default function Header() {
                 >
                   Apply Now
                   <Icon name="ArrowRightIcon" size={14} />
-                </Link>
-                <Link
-                  href="/admission"
-                  onClick={() => setMobileOpen(false)}
-                  className="flex items-center justify-center gap-2 w-full px-5 py-3 border border-border text-foreground font-medium rounded-xl hover:bg-muted transition-colors"
-                >
-                  Inquiry Form
                 </Link>
               </div>
             </motion.div>
