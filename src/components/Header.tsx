@@ -53,7 +53,7 @@ export default function Header() {
               className="flex items-center gap-3 group"
               aria-label="Horizon EBHS School Home"
             >
-              <AppLogo size={64} />
+              <AppLogo size={36} />
 
               <div className="flex flex-col">
                 {/* Mobile & Tablet */}
@@ -135,7 +135,7 @@ export default function Header() {
             >
               <div className="flex items-center justify-between p-4 border-b border-border">
                 <div className="flex items-center gap-2">
-                  <AppLogo size={64} />
+                  <AppLogo size={36} />
                   <span className="font-display font-bold text-base">
                     Horizon EBHS School
                   </span>

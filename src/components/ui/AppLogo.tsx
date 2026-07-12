@@ -15,7 +15,7 @@ interface AppLogoProps {
 const AppLogo = memo(function AppLogo({
   src = '/logo.png',
   iconName = 'SparklesIcon',
-  size = 64,
+  size = 36,
   className = '',
   onClick,
 }: AppLogoProps) {
