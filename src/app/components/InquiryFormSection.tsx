@@ -21,7 +21,7 @@ export default function InquiryFormSection() {
   };
 
   return (
-    <section className="section-pad bg-muted" id="inquiry">
+    <section className="section-pad bg-muted overflow-hidden" id="inquiry">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           {/* Left Info */}

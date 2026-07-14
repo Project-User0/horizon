@@ -7,7 +7,7 @@ import { historyTimeline } from '@/data/school';
 
 export default function SchoolHistory() {
   return (
-    <section className="section-pad bg-muted" id="history">
+    <section className="section-pad bg-muted overflow-hidden" id="history">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Our Journey"
