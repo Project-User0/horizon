@@ -32,7 +32,7 @@ export default function FloatingButtons() {
       </a>
       {/* Inquiry Button */}
       <Link
-        href="/admission"
+        href="/#inquiry"
         className="px-4 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-semibold shadow-lg hover:bg-accent transition-all hover:scale-105 flex items-center gap-2"
         aria-label="Submit an inquiry"
       >

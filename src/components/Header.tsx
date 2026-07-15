@@ -88,7 +88,7 @@ export default function Header() {
             {/* Desktop CTA */}
             <div className="hidden lg:flex items-center gap-3">
               <Link
-                href="/admission"
+                href="/admission/#apply-form"
                 className="inline-flex items-center gap-2 px-5 py-2.5 bg-primary text-primary-foreground text-sm font-semibold rounded-xl hover:bg-accent transition-all duration-200 shadow-sm hover:shadow-glow-blue"
               >
                 Apply Now
